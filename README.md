@@ -11,7 +11,7 @@ Script P digumenghitung danentukan peringkat berdarkan metode **SAW (Saya Addi
 4. dyhzhhxhdjcjfifcicm
 ghududdidiiddhuudyyudhhfhd
 ## dnfnjgggfj
-Data setiap  dijsjffffffdddhxhhjejejjxnuuudjdk dijejedhhdhdxhchufuf
+Data setiap  dijsjffffffdddhxhhjejejjxnuuudjdk dijejedhhdhdxhchufufdhude
 ```pythonGgshsdidixidjjjdjd
 data = {cccdhhdhdhhhhehdhdhdhjd
     "Andi": {"cash": 100, "asset": 500 "shhshsage": 35},
