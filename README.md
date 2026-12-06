@@ -8,7 +8,7 @@ Script P digumenghitung danentukan peringkat berdarkan metode **SAW (Saya Addi
 1. Ccc
 2. 
 3. uuuuduvjjcjjjidiid
-4. dyhzhhxhdjcjfifdjdjjd
+4. dyhzhhxhdjcjfifdjdjjduuu
 ghududdidi
 ## dnfnjgggfjjhehhenenjdjhh
 Data setiap  dijsjfj dijejedhhdhdjej
