@@ -14,7 +14,7 @@ ghududdidiuuu
 Data setiap  dijsjfj dijejedhhdhdjej
 ```pythonGgshsdidixidj
 datdhdjdjdjjd
-    "Andi": {"cash": 100, "asse 500ididjdjjddid "shhshsage": 3
+    "Andi": {"cash": 100, "asse 500ididjdjjddid "shhshsage"
     "Budi": {"cash": 200, "asset": 3 sjjs"age": 40},
     "Cici": {"cash": 150, "asset": 700, "age": 28},
     "Dedi": {"cash": 50, "asset": 200, "age": 45}
