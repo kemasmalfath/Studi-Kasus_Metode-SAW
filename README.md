@@ -13,7 +13,7 @@ ghududdidiuuu
 ## dnfnjgggfjjhehhenenjdjhh
 Data setiap  dijsjfj dijejedhhdhdjej
 ```pythonGgshsdidixidjjjxjx
-datdhdjdjdjjddhhhfhf
+datdhdjdjdjjddhhhfhfdjdjjd
     "Andi": {"cash": 100, "asse 500ididjdjnxmjxjddid "shhshsage"susuud
     "Budi": {"cash": 200, "asset": 3 sjjs"age": 40},
     "Cici": {"cash": 150, "asset": 700, "age": 28},
