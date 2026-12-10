@@ -13,7 +13,7 @@ ghududdid
 ## dnfnjgggfjjheh
 Data setiap  dijsjfj dij
 ```cuufu
-datdhdjdjdjjddhhhfhfcjufufiio
+datdhdjdjdjjddhhhfhfcjufufiiommm
     "Andi": {"cash": 100, "assecucif 500ididjdjnxmjxjddid "shhshsage"susuud
     "Budi": {"cash": 200, "asset": 3 sjjs"age": 40},
     "Cici": {"cash": 150, "asset": 700, "age": 28},
