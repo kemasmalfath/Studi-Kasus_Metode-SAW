@@ -12,7 +12,7 @@ Script P digumenghitung danentukan peringkat berdarkan metode **SAW (Saya Addi
 ghududdidiuuu
 ## dnfnjgggfjjheh
 Data setiap  dijsjfj dijejjkkk
-```cuufuufduuu
+```cuufuufd
 datdhdjdjdjjddhhhfhfcjufufiio
     "Andi": {"cash": 100, "assecucifnkk 500ididjdjnxmjxjddid "shhshsage"susuud
     "Budi": {"cash": 200, "asset": 3 sjjs"age": 40},
