@@ -1,5 +1,5 @@
 lidjdjdiididjdjddjdjfudhlllll
-Script P digumenghitung danentukan peringkat berdarkan metode **SAW (Saya Addi
+Script P digumenghitung danentukan peringkat berdarkan metode **SAW (Saya A
 | Asd
 2. LLLLJXJJDLLLLL
    V = (w_cash
