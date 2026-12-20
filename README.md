@@ -2,7 +2,7 @@ lidjdjdiididjdjddjdjfudhlllll
 Script P digumenghitung danentukan peringkat berdarkan metode **SAW (Saya A
 | Asd
 2. LLLLJXJJDLLLLL
-   V = (w_cash
+   V = (w_cashjdjd
 3. **njlll
    - 
 1. Cccdjud
