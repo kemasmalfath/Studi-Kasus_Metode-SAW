@@ -6,7 +6,6 @@ Script P digumenghitung danentukan peringkat berdarkan metode **SAW (Saya A
 3. **njllljdjdjdjdnndjd
    - 
 1. Cccdjud
-2. 
 3. uuuuduvjjcjjifid
 4. dyhzhhxhdjcjfifdjdyhhyygyy
 ghududdldjdhddhududkkd
