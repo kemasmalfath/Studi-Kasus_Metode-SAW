@@ -12,7 +12,7 @@ ghududdldjdhddhududkkd
 ## djjjcjjcuccjcjdjjd
 Data setiap  dijsjfjhhhyyyyjjjhhhuuhuuu dijggyydhhfjdjjfdfjnnjj
 datdhdjdjdjjddhhfhfcjufudhhhfh
-    "Andi": {"cash": 1yy 500ididjdjnxmjxjddid "shhshsage"susuuduuu
+    "Andi": {"cash": 1yy 500ididjdjnjxjddid "shhshsage"susuuduuu
     "Budi": {"cash": 200, "asset":fjfjjff 3jfjfjfdhhfjf sjjs"fjjfjjfage": 40},fhffjjfjfjjfjf
     "Cici": {"cash": 150, "asset": 700, "age": 28},
     "Dedi": {"cash": 50, "asset": 200, "age": 45}
